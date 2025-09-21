@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punjab Farmer Guidance | ਖੇਤੀ ਸਲਾਹ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        /* CSS styles remain the same as provided */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        :root {
+            --primary-color: #2a9d8f;
+            --secondary-color: #e9c46a;
+            --background-color: #f8f9fa;
+            --text-color: #333;
+            --card-bg: #ffffff;
+            --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--card-bg);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .language-selector button {
+            border: 1px solid var(--primary-color);
+            background-color: transparent;
+            color: var(--primary-color);
+            padding: 0.5rem 1rem;
+            margin-left: 0.5rem;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .language-selector button:hover, .language-selector button.active {
+            background-color: var(--primary-color);
+            color: #fff;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 5rem 1rem;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&w=2070') no-repeat center center/cover;
+            color: #fff;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Content Sections */
+        .content-section {
+            padding: 4rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .content-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .content-section h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--primary-color);
+            border-radius: 2px;
+        }
+
+        /* Card Layout */
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            text-align: left;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .card-content p {
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .card-content .details {
+            font-size: 0.9rem;
+            border-left: 3px solid var(--secondary-color);
+            padding-left: 10px;
+            margin-top: 1rem;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: var(--secondary-color);
+            color: var(--text-color);
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .download-btn:hover {
+            background-color: #d8b056;
+        }
+        
+        /* Schemes Section */
+        .schemes-list {
+            text-align: left;
+            max-width: 900px;
+            margin: 2rem auto 0;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .scheme-item {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            border-left: 5px solid var(--primary-color);
+        }
+        .scheme-item h3 {
+             color: var(--primary-color);
+             margin-bottom: 0.5rem;
+        }
+
+        /* Search Filters */
+        .filters {
+            text-align: center;
+            padding: 2rem 0;
+            background-color: #eaf6f5;
+        }
+        #cropSearch {
+            width: 50%;
+            max-width: 500px;
+            padding: 0.8rem 1.2rem;
+            border-radius: 30px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+
+        /* Calendar */
+        .calendar-container {
+            overflow-x: auto;
+            text-align: left;
+        }
+        .calendar-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 2rem;
+            box-shadow: var(--shadow);
+        }
+        .calendar-table th, .calendar-table td {
+            padding: 1rem;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+        .calendar-table th {
+            background-color: var(--primary-color);
+            color: #fff;
+        }
+        .sowing-time { background-color: #a8d5e2; }
+        .harvest-time { background-color: #f7d692; }
+
+
+        /* Chatbot */
+        .chatbot-container .chat-icon {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: var(--primary-color);
+            color: #fff;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        .chatbot-container .chat-icon:hover {
+            transform: scale(1.1);
+        }
+
+        .chat-window {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            width: 350px;
+            max-height: 500px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            transform: scale(0);
+            transform-origin: bottom right;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .chat-window.open {
+            transform: scale(1);
+        }
+
+        .chat-header {
+            background: var(--primary-color);
+            color: #fff;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .chat-header .close-btn {
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        .chat-body {
+            flex-grow: 1;
+            padding: 1rem;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .chat-message {
+            padding: 0.7rem 1rem;
+            border-radius: 15px;
+            max-width: 80%;
+        }
+        .chat-message p {
+            margin: 0;
+            line-height: 1.4;
+        }
+        .chat-message.user {
+            background: #e9e9eb;
+            align-self: flex-end;
+            border-bottom-right-radius: 0;
+        }
+        .chat-message.bot {
+            background: #f1f0f0;
+            align-self: flex-start;
+            border-bottom-left-radius: 0;
+        }
+        .chat-footer {
+            display: flex;
+            align-items: center;
+            padding: 0.5rem;
+            border-top: 1px solid #ddd;
+        }
+        #chat-input {
+            flex-grow: 1;
+            border: none;
+            padding: 0.8rem;
+            border-radius: 20px;
+            background: #f1f0f0;
+        }
+        #chat-input:focus {
+            outline: none;
+        }
+        #mic-btn, #send-btn, .upload-btn {
+            background: var(--primary-color);
+            border: none;
+            color: #fff;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            margin-left: 0.5rem;
+            cursor: pointer;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+        .upload-btn {
+            margin-left: 0;
+            margin-right: 0.5rem;
+        }
+        #mic-btn.listening {
+            background-color: #e74c3c;
+            transform: scale(1.1);
+        }
+        .chat-message img.uploaded-image {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-top: 8px;
+        }
+
+        .chat-message.loading {
+            background: #f1f0f0;
+            align-self: flex-start;
+            border-bottom-left-radius: 0;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 12px 15px;
+        }
+        .loading span {
+            width: 8px;
+            height: 8px;
+            background-color: #999;
+            border-radius: 50%;
+            animation: bounce 1.4s infinite ease-in-out both;
+        }
+        .loading span:nth-child(1) { animation-delay: -0.32s; }
+        .loading span:nth-child(2) { animation-delay: -0.16s; }
+        @keyframes bounce {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1.0); }
+        }
+        
+        /* Feedback Section */
+        .feedback-form {
+            max-width: 700px;
+            margin: 2rem auto 0;
+            background: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+        .feedback-form .subtitle {
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+            color: #666;
+        }
+        .star-rating {
+            margin-bottom: 1.5rem;
+        }
+        .star-rating .fa-star {
+            font-size: 2.5rem;
+            color: #ccc;
+            cursor: pointer;
+            transition: color 0.2s ease, transform 0.2s ease;
+            padding: 0 0.3rem;
+        }
+        .star-rating .fa-star:hover,
+        .star-rating .fa-star.selected {
+            color: var(--secondary-color);
+            transform: scale(1.2);
+        }
+        .feedback-form textarea {
+            width: 100%;
+            padding: 0.8rem 1.2rem;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+            margin-bottom: 1.5rem;
+            resize: vertical;
+            font-family: 'Poppins', sans-serif;
+        }
+         .feedback-form button {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.8rem 2rem;
+         }
+         .feedback-form button:hover {
+            background-color: #248a7f;
+         }
+
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #333;
+            color: #fff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .chat-window {
+                width: 90%;
+                height: 70%;
+                bottom: 80px;
+                right: 5%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#" class="logo" data-lang-key="logo">🌾 Punjab Farmer Guidance</a>
+            <div class="nav-links">
+                <a href="#crops" data-lang-key="nav_crops">Crops</a>
+                <a href="#calendar" data-lang-key="nav_calendar">Calendar</a>
+                <a href="#schemes" data-lang-key="nav_schemes">Schemes</a>
+            </div>
+            <div class="language-selector">
+                <button onclick="changeLanguage('en')" class="active">English</button>
+                <button onclick="changeLanguage('hi')">हिंदी</button>
+                <button onclick="changeLanguage('pa')">ਪੰਜਾਬੀ</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1 data-lang-key="hero_title">Empowering Punjab's Farmers with AI</h1>
+            <p data-lang-key="hero_subtitle">Accurate information on crops, weather, and government schemes, all in your language.</p>
+        </section>
+
+        <section class="filters">
+             <input type="search" id="cropSearch" onkeyup="filterCrops()" placeholder="Search for crops...">
+        </section>
+
+
+        <section id="crops" class="content-section">
+            <h2 data-lang-key="crops_title">Major Crops of Punjab</h2>
+            <div class="card-container" id="crop-container">
+                <!-- Crop cards will be dynamically inserted here -->
+            </div>
+        </section>
+
+        <section id="calendar" class="content-section">
+            <h2 data-lang-key="calendar_title">Crop Calendar</h2>
+            <div class="calendar-container">
+                <!-- Calendar table will be dynamically inserted here -->
+            </div>
+        </section>
+        
+        <section id="schemes" class="content-section">
+            <h2 data-lang-key="schemes_title">Government Schemes & Subsidies</h2>
+            <div class="schemes-list">
+                <div class="scheme-item">
+                    <h3 data-lang-key="scheme1_title">PM-Kisan Samman Nidhi</h3>
+                    <p data-lang-key="scheme1_desc">A central sector scheme with 100% funding from the Government of India. It provides an income support of Rs. 6,000 per year in three equal installments to all land holding farmer families.</p>
+                </div>
+                 <div class="scheme-item">
+                    <h3 data-lang-key="scheme2_title">Agriculture Infrastructure Fund (AIF)</h3>
+                    <p data-lang-key="scheme2_desc">Provides financial support for post-harvest infrastructure like warehouses, cold storage, food processing units.</p>
+                </div>
+                <div class="scheme-item">
+                    <h3 data-lang-key="scheme3_title">Punjab Horticulture Advancement and Sustainable Entrepreneurship (PHASE)</h3>
+                    <p data-lang-key="scheme3_desc">Promotes fruit orchards, exotic vegetables, mushrooms, and floriculture with incentives.</p>
+                </div>
+                <div class="scheme-item">
+                    <h3 data-lang-key="scheme4_title">Sub-Mission on Agricultural Mechanization (SMAM)</h3>
+                    <p data-lang-key="scheme4_desc">Provides subsidy on modern farm machinery like tractors, happy seeders, planters, sprayers.</p>
+                </div>
+                <div class="scheme-item">
+                    <h3 data-lang-key="scheme5_title">Crop Diversification & Water Conservation Scheme</h3>
+                    <p data-lang-key="scheme5_desc">Encourages farmers to shift from paddy to less water-intensive crops; support for drip irrigation.</p>
+                </div>
+                <div class="scheme-item">
+                    <h3 data-lang-key="scheme6_title">Crop Insurance & Kisan Credit Card (KCC)</h3>
+                    <p data-lang-key="scheme6_desc">Provides crop insurance under PMFBY and low-interest loans through Kisan Credit Cards.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="feedback" class="content-section">
+            <h2 data-lang-key="feedback_title">Feedback & Suggestions</h2>
+            <form id="feedback-form" class="feedback-form">
+                <p class="subtitle" data-lang-key="feedback_subtitle">We value your opinion! Let us know how we can improve.</p>
+                <div class="star-rating" data-rating="0">
+                    <i class="fa-solid fa-star" data-value="1"></i>
+                    <i class="fa-solid fa-star" data-value="2"></i>
+                    <i class="fa-solid fa-star" data-value="3"></i>
+                    <i class="fa-solid fa-star" data-value="4"></i>
+                    <i class="fa-solid fa-star" data-value="5"></i>
+                </div>
+                <textarea id="feedback-message" rows="5" placeholder="Your message..."></textarea>
+                <button type="submit" class="download-btn" data-lang-key="feedback_submit">Submit Feedback</button>
+            </form>
+             <div id="feedback-thanks" style="display:none; margin-top: 1.5rem; color: var(--primary-color); font-weight: 600; font-size: 1.2rem;"></div>
+        </section>
+
+    </main>
+
+    <div class="chatbot-container">
+        <div class="chat-icon" onclick="toggleChatbot()">
+            <i class="fa-solid fa-comments"></i>
+        </div>
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <h3 data-lang-key="chatbot_title">AI Assistant</h3>
+                <button class="close-btn" onclick="toggleChatbot()">&times;</button>
+            </div>
+            <div class="chat-body" id="chat-body">
+                <div class="chat-message bot">
+                    <p data-lang-key="chatbot_welcome">Hello! How can I help you with your farming questions today?</p>
+                </div>
+            </div>
+            <div class="chat-footer">
+                <label for="image-upload" class="upload-btn">
+                    <i class="fa-solid fa-paperclip"></i>
+                </label>
+                <input type="file" id="image-upload" accept="image/*" style="display: none;">
+                <input type="text" id="chat-input" placeholder="Ask a question..." onkeyup="checkEnter(event)">
+                <button id="mic-btn" onclick="toggleMic()"><i class="fa-solid fa-microphone"></i></button>
+                <button id="send-btn" onclick="sendMessage()"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p data-lang-key="footer_text">&copy; 2025 Punjab Farmer Guidance. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script>
+        // --- 1. DATA & TRANSLATIONS ---
+        const translations = {
+            en: {
+                logo: "🌾 Punjab Farmer Guidance",
+                nav_crops: "Crops",
+                nav_calendar: "Calendar",
+                nav_schemes: "Schemes",
+                hero_title: "Empowering Punjab's Farmers with AI",
+                hero_subtitle: "Accurate information on crops, weather, and schemes, all in your language.",
+                crops_title: "Major Crops of Punjab",
+                calendar_title: "Crop Calendar",
+                schemes_title: "Government Schemes & Subsidies",
+                scheme1_title: "PM-Kisan Samman Nidhi",
+                scheme1_desc: "A central sector scheme with 100% funding from the Government of India. It provides an income support of Rs. 6,000 per year in three equal installments to all land holding farmer families.",
+                scheme2_title: "Agriculture Infrastructure Fund (AIF)",
+                scheme2_desc: "Provides financial support for post-harvest infrastructure like warehouses, cold storage, food processing units.",
+                scheme3_title: "Punjab Horticulture Advancement and Sustainable Entrepreneurship (PHASE)",
+                scheme3_desc: "Promotes fruit orchards, exotic vegetables, mushrooms, and floriculture with incentives.",
+                scheme4_title: "Sub-Mission on Agricultural Mechanization (SMAM)",
+                scheme4_desc: "Provides subsidy on modern farm machinery like tractors, happy seeders, planters, sprayers.",
+                scheme5_title: "Crop Diversification & Water Conservation Scheme",
+                scheme5_desc: "Encourages farmers to shift from paddy to less water-intensive crops; support for drip irrigation.",
+                scheme6_title: "Crop Insurance & Kisan Credit Card (KCC)",
+                scheme6_desc: "Provides crop insurance under PMFBY and low-interest loans through Kisan Credit Cards.",
+                chatbot_title: "AI Assistant",
+                chatbot_welcome: "Hello! How can I help you with your farming questions today?",
+                footer_text: "&copy; 2025 Punjab Farmer Guidance. All Rights Reserved.",
+                download_pdf: "Download Guide (PDF)",
+                search_placeholder: "Search for crops...",
+                sowing_time_label: "Sowing Time:",
+                harvest_time_label: "Harvesting Time:",
+                calendar_crop: "Crop",
+                calendar_sowing: "Sowing Period",
+                calendar_harvesting: "Harvesting Period",
+                chatbot_placeholder_ask: "Ask a question...",
+                chatbot_placeholder_listen: "Listening...",
+                chatbot_placeholder_image: "Image selected. Add a question...",
+                feedback_title: "Feedback & Suggestions",
+                feedback_subtitle: "We value your opinion! Let us know how we can improve.",
+                feedback_placeholder: "Your message...",
+                feedback_submit: "Submit Feedback",
+                feedback_thanks_msg: "Thank you for your feedback!"
+            },
+            hi: {
+                logo: "🌾 पंजाब किसान मार्गदर्शन",
+                nav_crops: "फसलें",
+                nav_calendar: "कैलेंडर",
+                nav_schemes: "योजनाएं",
+                hero_title: "एआई के साथ पंजाब के किसानों को सशक्त बनाना",
+                hero_subtitle: "फसलों, मौसम और सरकारी योजनाओं पर सटीक जानकारी, सब आपकी भाषा में।",
+                crops_title: "पंजाब की प्रमुख फसलें",
+                calendar_title: "फसल कैलेंडर",
+                schemes_title: "सरकारी योजनाएं और सब्सिडी",
+                scheme1_title: "पीएम-किसान सम्मान निधि",
+                scheme1_desc: "भारत सरकार से 100% वित्त पोषण के साथ एक केंद्रीय क्षेत्र की योजना। यह सभी भूमि धारक किसान परिवारों को तीन समान किश्तों में प्रति वर्ष 6,000 रुपये की आय सहायता प्रदान करती है।",
+                scheme2_title: "कृषि अवसंरचना कोष (एआईएफ)",
+                scheme2_desc: "कटाई के बाद के ढाँचों जैसे गोदाम, कोल्ड स्टोरेज, फूड प्रोसेसिंग यूनिट आदि बनाने के लिए वित्तीय सहायता।",
+                scheme3_title: "पंजाब बागवानी उन्नति और सतत उद्यमिता (PHASE)",
+                scheme3_desc: "फल बगीचे, विदेशी सब्ज़ियाँ, मशरूम व फूलों की खेती को प्रोत्साहन और प्रोत्साहन राशि।",
+                scheme4_title: "कृषि यंत्रीकरण पर उप-मिशन (एसएमएएम)",
+                scheme4_desc: "आधुनिक कृषि उपकरण जैसे ट्रैक्टर, हैप्पी सीडर, प्लांटर, स्प्रेयर आदि पर सब्सिडी।",
+                scheme5_title: "फसल विविधीकरण और जल संरक्षण योजना",
+                scheme5_desc: "किसानों को धान से कम पानी वाली फसलों की ओर प्रोत्साहित करना; ड्रिप सिंचाई पर सहायता।",
+                scheme6_title: "फसल बीमा और किसान क्रेडिट कार्ड (केसीसी)",
+                scheme6_desc: "प्रधानमंत्री फसल बीमा योजना (PMFBY) के तहत फसल बीमा और किसान क्रेडिट कार्ड से कम ब्याज पर ऋण।",
+                chatbot_title: "एआई सहायक",
+                chatbot_welcome: "नमस्ते! आज मैं आपके खेती से जुड़े सवालों में कैसे मदद कर सकता हूँ?",
+                footer_text: "&copy; 2025 पंजाब किसान मार्गदर्शन। सर्वाधिकार सुरक्षित।",
+                download_pdf: "गाइड डाउनलोड करें (पीडीएफ)",
+                search_placeholder: "फसलों के लिए खोजें...",
+                sowing_time_label: "बुवाई का समय:",
+                harvest_time_label: "कटाई का समय:",
+                calendar_crop: "फसल",
+                calendar_sowing: "बुवाई की अवधि",
+                calendar_harvesting: "कटाई की अवधि",
+                chatbot_placeholder_ask: "एक सवाल पूछो...",
+                chatbot_placeholder_listen: "सुन रहा है...",
+                chatbot_placeholder_image: "छवि चयनित। एक प्रश्न जोड़ें...",
+                feedback_title: "प्रतिक्रिया और सुझाव",
+                feedback_subtitle: "हम आपकी राय को महत्व देते हैं! हमें बताएं कि हम कैसे सुधार कर सकते हैं।",
+                feedback_placeholder: "आपका संदेश...",
+                feedback_submit: "प्रतिक्रिया भेजें",
+                feedback_thanks_msg: "आपकी प्रतिक्रिया के लिए धन्यवाद!"
+            },
+            pa: {
+                logo: "🌾 ਪੰਜਾਬ ਕਿਸਾਨ ਮਾਰਗਦਰਸ਼ਨ",
+                nav_crops: "ਫਸਲਾਂ",
+                nav_calendar: "ਕੈਲੰਡਰ",
+                nav_schemes: "ਸਕੀਮਾਂ",
+                hero_title: "ਏਆਈ ਨਾਲ ਪੰਜਾਬ ਦੇ ਕਿਸਾਨਾਂ ਨੂੰ ਸ਼ਕਤੀਕਰਨ",
+                hero_subtitle: "ਫਸਲਾਂ, ਮੌਸਮ ਅਤੇ ਸਰਕਾਰੀ ਸਕੀਮਾਂ ਬਾਰੇ ਸਹੀ ਜਾਣਕਾਰੀ, ਸਭ ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਵਿੱਚ।",
+                crops_title: "ਪੰਜਾਬ ਦੀਆਂ ਪ੍ਰਮੁੱਖ ਫਸਲਾਂ",
+                calendar_title: "ਫਸਲ ਕੈਲੰਡਰ",
+                schemes_title: "ਸਰਕਾਰੀ ਸਕੀਮਾਂ ਅਤੇ ਸਬਸਿਡੀਆਂ",
+                scheme1_title: "ਪੀਐਮ-ਕਿਸਾਨ ਸਨਮਾਨ ਨਿਧੀ",
+                scheme1_desc: "ਭਾਰਤ ਸਰਕਾਰ ਤੋਂ 100% ਫੰਡਿੰਗ ਵਾਲੀ ਇੱਕ ਕੇਂਦਰੀ ਖੇਤਰ ਦੀ ਯੋਜਨਾ। ਇਹ ਸਾਰੇ ਜ਼ਮੀਨੀ ਮਾਲਕ ਕਿਸਾਨ ਪਰਿਵਾਰਾਂ ਨੂੰ ਤਿੰਨ ਬਰਾਬਰ ਕਿਸ਼ਤਾਂ ਵਿੱਚ ਪ੍ਰਤੀ ਸਾਲ 6,000 ਰੁਪਏ ਦੀ ਆਮਦਨ ਸਹਾਇਤਾ ਪ੍ਰਦਾਨ ਕਰਦੀ ਹੈ।",
+                scheme2_title: "ਖੇਤੀਬਾੜੀ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਫੰਡ (ਏਆਈਐਫ)",
+                scheme2_desc: "ਫਸਲ ਦੀ ਕਟਾਈ ਤੋਂ ਬਾਅਦ ਦੇ ਢਾਂਚੇ ਜਿਵੇਂ ਕਿ ਗੋਦਾਮ, ਕੋਲਡ ਸਟੋਰੇਜ, ਫੂਡ ਪ੍ਰੋਸੈਸਿੰਗ ਯੂਨਿਟ ਲਈ ਵਿੱਤੀ ਸਹਾਇਤਾ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।",
+                scheme3_title: "ਪੰਜਾਬ ਬਾਗਬਾਨੀ ਉੱਨਤੀ ਅਤੇ ਟਿਕਾਊ ਉੱਦਮਤਾ (PHASE)",
+                scheme3_desc: "ਫਲਦਾਰ ਬਾਗਾਂ, ਵਿਦੇਸ਼ੀ ਸਬਜ਼ੀਆਂ, ਖੁੰਭ ਅਤੇ ਫੁੱਲਾਂ ਦੀ ਖੇਤੀ ਲਈ ਪ੍ਰੋਤਸਾਹਨ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।",
+                scheme4_title: "ਖੇਤੀਬਾੜੀ ਮਸ਼ੀਨੀਕਰਨ 'ਤੇ ਸਬ-ਮਿਸ਼ਨ (SMAM)",
+                scheme4_desc: "ਆਧੁਨਿਕ ਖੇਤੀ ਯੰਤਰਾਂ ਜਿਵੇਂ ਟਰੈਕਟਰ, ਹੈਪੀ ਸੀਡਰ, ਪਲਾਂਟਰ, ਸਪ੍ਰੇਅਰ ’ਤੇ ਸਬਸਿਡੀ ਮਿਲਦੀ ਹੈ।",
+                scheme5_title: "ਫਸਲੀ ਵਿਭਿੰਨਤਾ ਅਤੇ ਪਾਣੀ ਬਚਾਓ ਯੋਜਨਾ",
+                scheme5_desc: "ਕਿਸਾਨਾਂ ਨੂੰ ਧਾਨ ਦੀ ਥਾਂ ਘੱਟ ਪਾਣੀ ਵਾਲੀਆਂ ਫਸਲਾਂ ਵੱਲ ਪ੍ਰੇਰਿਤ ਕਰਨਾ; ਡ੍ਰਿਪ ਸਿੰਚਾਈ ਲਈ ਸਹਾਇਤਾ।",
+                scheme6_title: "ਫਸਲ ਬੀਮਾ ਅਤੇ ਕਿਸਾਨ ਕ੍ਰੈਡਿਟ ਕਾਰਡ (ਕੇਸੀਸੀ)",
+                scheme6_desc: "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਫਸਲ ਬੀਮਾ ਯੋਜਨਾ (PMFBY) ਤਹਿਤ ਫਸਲ ਬੀਮਾ ਅਤੇ ਕਿਸਾਨ ਕਰੈਡਿਟ ਕਾਰਡ ਰਾਹੀਂ ਘੱਟ ਵਿਆਜ ਵਾਲੇ ਕਰਜ਼ੇ।",
+                chatbot_title: "ਏਆਈ ਸਹਾਇਕ",
+                chatbot_welcome: "ਸਤ ਸ੍ਰੀ ਅਕਾਲ! ਅੱਜ ਮੈਂ ਤੁਹਾਡੇ ਖੇਤੀਬਾੜੀ ਦੇ ਸਵਾਲਾਂ ਵਿੱਚ ਕਿਵੇਂ ਮਦਦ ਕਰ ਸਕਦਾ ਹਾਂ?",
+                footer_text: "&copy; 2025 ਪੰਜਾਬ ਕਿਸਾਨ ਮਾਰਗਦਰਸ਼ਨ। ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।",
+                download_pdf: "ਗਾਈਡ ਡਾਊਨਲੋਡ ਕਰੋ (PDF)",
+                search_placeholder: "ਫਸਲਾਂ ਦੀ ਖੋਜ ਕਰੋ...",
+                sowing_time_label: "ਬਿਜਾਈ ਦਾ ਸਮਾਂ:",
+                harvest_time_label: "ਕਟਾਈ ਦਾ ਸਮਾਂ:",
+                calendar_crop: "ਫਸਲ",
+                calendar_sowing: "ਬਿਜਾਈ ਦੀ ਮਿਆਦ",
+                calendar_harvesting: "ਕਟਾਈ ਦੀ ਮਿਆਦ",
+                chatbot_placeholder_ask: "ਇੱਕ ਸਵਾਲ ਪੁੱਛੋ...",
+                chatbot_placeholder_listen: "ਸੁਣ ਰਿਹਾ ਹੈ...",
+                chatbot_placeholder_image: "ਚਿੱਤਰ ਚੁਣਿਆ ਗਿਆ। ਇੱਕ ਸਵਾਲ ਸ਼ਾਮਲ ਕਰੋ...",
+                feedback_title: "ਫੀਡਬੈਕ ਅਤੇ ਸੁਝਾਅ",
+                feedback_subtitle: "ਅਸੀਂ ਤੁਹਾਡੀ ਰਾਇ ਦੀ ਕਦਰ ਕਰਦੇ ਹਾਂ! ਸਾਨੂੰ ਦੱਸੋ ਕਿ ਅਸੀਂ ਕਿਵੇਂ ਸੁਧਾਰ ਕਰ ਸਕਦੇ ਹਾਂ।",
+                feedback_placeholder: "ਤੁਹਾਡਾ ਸੁਨੇਹਾ...",
+                feedback_submit: "ਫੀਡਬੈਕ ਜਮ੍ਹਾਂ ਕਰੋ",
+                feedback_thanks_msg: "ਤੁਹਾਡੀ ਫੀਡਬੈਕ ਲਈ ਧੰਨਵਾਦ!"
+            }
+        };
+
+        const cropData = [
+            {
+                id: "wheat",
+                img: "image wheat.png",
+                title: { en: "Wheat (ਕਣਕ)", hi: "गेहूं (कनक)", pa: "ਕਣਕ" },
+                description: {
+                    en: "A major rabi crop, wheat is the staple food of Punjab. Requires cool, moist weather during growth and dry, sunny weather at ripening.",
+                    hi: "एक प्रमुख रबी फसल, गेहूं पंजाब का मुख्य भोजन है। विकास के दौरान ठंडे, नम मौसम और पकने के समय शुष्क, धूप वाले मौसम की आवश्यकता होती है।",
+                    pa: "ਇੱਕ ਪ੍ਰਮੁੱਖ ਹਾੜੀ ਦੀ ਫਸਲ, ਕਣਕ ਪੰਜਾਬ ਦਾ ਮੁੱਖ ਭੋਜਨ ਹੈ। ਇਸਨੂੰ ਵਧਣ ਦੌਰਾਨ ਠੰਢੇ, ਨਮੀ ਵਾਲੇ ਮੌਸਮ ਅਤੇ ਪੱਕਣ ਵੇਲੇ ਖੁਸ਼ਕ, ਧੁੱਪ ਵਾਲੇ ਮੌਸਮ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ।",
+                },
+                sowing: { en: "October-December", hi: "अक्टूबर-दिसंबर", pa: "ਅਕਤੂਬਰ-ਦਸੰਬਰ" },
+                harvesting: { en: "March-May", hi: "मार्च-मई", pa: "ਮਾਰਚ-ਮਈ" },
+            },
+            {
+                id: "rice",
+                img: "image rice.png",
+                title: { en: "Rice (ਝੋਨਾ)", hi: "चावल (झोना)", pa: "ਝੋਨਾ" },
+                description: {
+                    en: "The primary kharif crop in Punjab. It thrives in hot and humid conditions and requires significant water for irrigation.",
+                    hi: "पंजाब में प्रमुख खरीफ फसल। यह गर्म और आर्द्र परिस्थितियों में पनपती है और सिंचाई के लिए महत्वपूर्ण पानी की आवश्यकता होती है।",
+                    pa: "ਪੰਜਾਬ ਵਿੱਚ ਮੁੱਖ ਸਾਉਣੀ ਦੀ ਫਸਲ। ਇਹ ਗਰਮ ਅਤੇ ਨਮੀ ਵਾਲੀਆਂ ਸਥਿਤੀਆਂ ਵਿੱਚ ਵਧਦੀ ਹੈ ਅਤੇ ਸਿੰਚਾਈ ਲਈ ਕਾਫ਼ੀ ਪਾਣੀ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ।",
+                },
+                sowing: { en: "June-July", hi: "जून-जुलाई", pa: "ਜੂਨ-ਜੁਲਾਈ" },
+                harvesting: { en: "October-November", hi: "अक्टूबर-नवंबर", pa: "ਅਕਤੂਬਰ-ਨਵੰਬਰ" },
+            },
+            {
+                id: "maize",
+                img: "image maize.png",
+                title: { en: "Maize (ਮੱਕੀ)", hi: "मक्का (मक्की)", pa: "ਮੱਕੀ" },
+                description: {
+                    en: "An important kharif crop used for both food and animal feed. It requires moderate rainfall and well-drained soil.",
+                    hi: "भोजन और पशु चारे दोनों के लिए उपयोग की जाने वाली एक महत्वपूर्ण खरीफ फसल। इसे मध्यम वर्षा और अच्छी जल निकासी वाली मिट्टी की आवश्यकता होती है।",
+                    pa: "ਭੋਜਨ ਅਤੇ ਪਸ਼ੂਆਂ ਦੀ ਖੁਰਾਕ ਦੋਵਾਂ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਇੱਕ ਮਹੱਤਵਪੂਰਨ ਸਾਉਣੀ ਦੀ ਫਸਲ। ਇਸ ਨੂੰ ਦਰਮਿਆਨੀ ਬਾਰਿਸ਼ ਅਤੇ ਚੰਗੀ ਨਿਕਾਸ ਵਾਲੀ ਮਿੱਟੀ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ।",
+                },
+                sowing: { en: "May-June", hi: "मई-जून", pa: "ਮਈ-ਜੂਨ" },
+                harvesting: { en: "September-October", hi: "सितंबर-अक्टूबर", pa: "ਸਤੰਬਰ-ਅਕਤੂਬਰ" },
+            },
+            {
+                id: "cotton",
+                img: "image cotton.png",
+                title: { en: "Cotton (ਕਪਾਹ)", hi: "कपास (कपास)", pa: "ਕਪਾਹ" },
+                description: {
+                    en: "A major cash crop (Kharif), known as 'White Gold'. It requires a long frost-free period and high temperatures.",
+                    hi: "एक प्रमुख नकदी फसल (खरीफ), जिसे 'सफेद सोना' कहा जाता है। इसे लंबे समय तक पाला-मुक्त अवधि और उच्च तापमान की आवश्यकता होती है।",
+                    pa: "'ਚਿੱਟੇ ਸੋਨੇ' ਵਜੋਂ ਜਾਣੀ ਜਾਂਦੀ ਇੱਕ ਪ੍ਰਮੁੱਖ ਨਕਦੀ ਫਸਲ (ਸਾਉਣੀ)। ਇਸ ਨੂੰ ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਠੰਡ-ਮੁਕਤ ਮਿਆਦ ਅਤੇ ਉੱਚ ਤਾਪਮਾਨ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ।",
+                },
+                sowing: { en: "April-May", hi: "अप्रैल-मई", pa: "ਅਪ੍ਰੈਲ-ਮਈ" },
+                harvesting: { en: "October-December", hi: "अक्टूबर-दिसंबर", pa: "ਅਕਤੂਬਰ-ਦਸੰਬਰ" },
+            },
+            {
+                id: "sugarcane",
+                img: "image sugarcane.png",
+                title: { en: "Sugarcane (ਗੰਨਾ)", hi: "गन्ना (गन्ना)", pa: "ਗੰਨਾ" },
+                description: {
+                    en: "A long-duration cash crop that requires a hot and humid climate. It is a major source of sugar and jaggery.",
+                    hi: "एक लंबी अवधि की नकदी फसल जिसके लिए गर्म और आर्द्र जलवायु की आवश्यकता होती है। यह चीनी और गुड़ का एक प्रमुख स्रोत है।",
+                    pa: "ਇੱਕ ਲੰਬੀ ਮਿਆਦ ਦੀ ਨਕਦੀ ਫਸਲ ਜਿਸ ਲਈ ਗਰਮ ਅਤੇ ਨਮੀ ਵਾਲੇ ਮੌਸਮ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ। ਇਹ ਖੰਡ ਅਤੇ ਗੁੜ ਦਾ ਇੱਕ ਪ੍ਰਮੁੱਖ ਸਰੋਤ ਹੈ।",
+                },
+                sowing: { en: "February-March", hi: "फरवरी-मार्च", pa: "ਫਰਵਰੀ-ਮਾਰਚ" },
+                harvesting: { en: "December-March", hi: "दिसंबर-मार्च", pa: "ਦਸੰਬਰ-ਮਾਰਚ" },
+            },
+            {
+                id: "barley",
+                img: "image barley.png",
+                title: { en: "Barley (ਜੌਂ)", hi: "जौ (जौ)", pa: "ਜੌਂ" },
+                description: {
+                    en: "A rabi cereal crop similar to wheat but more tolerant to saline and dry conditions. Used for food and malt production.",
+                    hi: "गेहूं के समान एक रबी अनाज की फसल लेकिन खारी और शुष्क परिस्थितियों के प्रति अधिक सहिष्णु। भोजन और माल्ट उत्पादन के لیے उपयोग किया जाता है।",
+                    pa: "ਕਣਕ ਵਰਗੀ ਇੱਕ ਹਾੜੀ ਦੀ ਅਨਾਜ ਫਸਲ ਪਰ ਖਾਰੇ ਅਤੇ ਸੁੱਕੇ ਹਾਲਾਤਾਂ ਪ੍ਰਤੀ ਵਧੇਰੇ ਸਹਿਣਸ਼ੀਲ। ਭੋਜਨ ਅਤੇ ਮਾਲਟ ਉਤਪਾਦਨ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।",
+                },
+                sowing: { en: "October-November", hi: "अक्टूबर-नवंबर", pa: "ਅਕਤੂਬਰ-ਨਵੰਬਰ" },
+                harvesting: { en: "March-April", hi: "मार्च-अप्रैल", pa: "ਮਾਰਚ-ਅਪ੍ਰੈਲ" },
+            },
+            {
+                id: "mustard",
+                img: "image mustard.png",
+                title: { en: "Mustard (ਸਰ੍ਹੋਂ)", hi: "सरसों (सरसों)", pa: "ਸਰ੍ਹੋਂ" },
+                description: {
+                    en: "A key rabi oilseed crop. The yellow flowers are a common sight in Punjab's fields during winter. Thrives in cool weather.",
+                    hi: "एक प्रमुख रबी तिलहन फसल। सर्दियों के दौरान पंजाब के खेतों में पीले फूल एक आम दृश्य हैं। ठंडे मौसम में पनपती है।",
+                    pa: "ਇੱਕ ਪ੍ਰਮੁੱਖ ਹਾੜੀ ਦੀ ਤੇਲ ਬੀਜ ਫਸਲ। ਸਰਦੀਆਂ ਦੌਰਾਨ ਪੰਜਾਬ ਦੇ ਖੇਤਾਂ ਵਿੱਚ ਪੀਲੇ ਫੁੱਲ ਇੱਕ ਆਮ ਦ੍ਰਿਸ਼ ਹਨ। ਠੰਢੇ ਮੌਸਮ ਵਿੱਚ ਵਧਦੀ ਹੈ।",
+                },
+                sowing: { en: "September-October", hi: "सितंबर-अक्टूबर", pa: "ਸਤੰਬਰ-ਅਕਤੂਬਰ" },
+                harvesting: { en: "February-March", hi: "फरवरी-मार्च", pa: "ਫਰਵਰੀ-ਮਾਰਚ" },
+            },
+            {
+                id: "gram",
+                img: "image chana.png",
+                title: { en: "Gram (ਛੋਲੇ)", hi: "चना (छोले)", pa: "ਛੋਲੇ" },
+                description: {
+                    en: "Also known as Chickpea, it is the most important rabi pulse crop. It is used for human consumption as well as animal feed.",
+                    hi: "इसे चना भी कहा जाता है, यह सबसे महत्वपूर्ण रबी दलहन फसल है। इसका उपयोग मानव उपभोग के साथ-साथ पशु चारे के लिए भी किया जाता है।",
+                    pa: "ਇਸਨੂੰ ਛੋਲੇ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ, ਇਹ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਹਾੜੀ ਦੀ ਦਾਲਾਂ ਦੀ ਫਸਲ ਹੈ। ਇਸਦੀ ਵਰਤੋਂ ਮਨੁੱਖੀ ਖਪਤ ਦੇ ਨਾਲ-ਨਾਲ ਪਸ਼ੂਆਂ ਦੀ ਖੁਰਾਕ ਲਈ ਵੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।",
+                },
+                sowing: { en: "October-November", hi: "अक्टूबर-नवंबर", pa: "ਅਕਤੂਬਰ-ਨਵੰਬਰ" },
+                harvesting: { en: "March-April", hi: "मार्च-अप्रैल", pa: "ਮਾਰਚ-ਅਪ੍ਰੈਲ" },
+            },
+            {
+                id: "moong",
+                img: "image moong.png",
+                title: { en: "Moong Bean (ਮੂੰਗੀ)", hi: "मूंग (मूंगी)", pa: "ਮੂੰਗੀ" },
+                description: {
+                    en: "A short-duration pulse crop grown in both Kharif and summer seasons. It enriches soil by fixing nitrogen.",
+                    hi: "एक छोटी अवधि की दलहन फसल जो खरीफ और गर्मी दोनों मौसमों में उगाई जाती है। यह नाइट्रोजन स्थिरीकरण द्वारा मिट्टी को समृद्ध करती है।",
+                    pa: "ਇੱਕ ਛੋਟੀ ਮਿਆਦ ਦੀ ਦਾਲਾਂ ਦੀ ਫਸਲ ਜੋ ਸਾਉਣੀ ਅਤੇ ਗਰਮੀਆਂ ਦੋਵਾਂ ਮੌਸਮਾਂ ਵਿੱਚ ਉਗਾਈ ਜਾਂਦੀ ਹੈ। ਇਹ ਨਾਈਟ੍ਰੋਜਨ ਨੂੰ ਸਥਿਰ ਕਰਕੇ ਮਿੱਟੀ ਨੂੰ ਅਮੀਰ ਬਣਾਉਂਦੀ ਹੈ।",
+                },
+                sowing: { en: "June-July / March-April", hi: "जून-जुलाई / मार्च-अप्रैल", pa: "ਜੂਨ-ਜੁਲਾਈ / ਮਾਰਚ-ਅਪ੍ਰੈਲ" },
+                harvesting: { en: "September-October / May-June", hi: "सितंबर-अक्टूबर / मई-जून", pa: "ਸਤੰਬਰ-ਅਕਤੂਬਰ / ਮਈ-ਜੂਨ" },
+            },
+            {
+                id: "bajra",
+                img: "image bajra.png",
+                title: { en: "Pearl Millet (ਬਾਜਰਾ)", hi: "बाजरा (बाजरा)", pa: "ਬਾਜਰਾ" },
+                description: {
+                    en: "A highly drought-tolerant Kharif crop, suitable for the arid and semi-arid regions of Punjab. Used as a staple food and fodder.",
+                    hi: "एक अत्यधिक सूखा-सहिष्णु खरीफ फसल, जो पंजाब के शुष्क और अर्ध-शुष्क क्षेत्रों के लिए उपयुक्त है। मुख्य भोजन और चारे के रूप में उपयोग किया जाता है।",
+                    pa: "ਇੱਕ ਬਹੁਤ ਜ਼ਿਆਦਾ ਸੋਕਾ-ਸਹਿਣਸ਼ੀਲ ਸਾਉਣੀ ਦੀ ਫਸਲ, ਜੋ ਪੰਜਾਬ ਦੇ ਸੁੱਕੇ ਅਤੇ ਅਰਧ-ਸੁੱਕੇ ਖੇਤਰਾਂ ਲਈ ਢੁਕਵੀਂ ਹੈ। ਮੁੱਖ ਭੋਜਨ ਅਤੇ ਚਾਰੇ ਵਜੋਂ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।",
+                },
+                sowing: { en: "June-July", hi: "जून-जुलाई", pa: "ਜੂਨ-ਜੁਲਾਈ" },
+                harvesting: { en: "September-October", hi: "सितंबर-अक्टूबर", pa: "ਸਤੰਬਰ-ਅਕਤੂਬਰ" },
+            }
+        ];
+
+        let currentLang = 'en';
+        let uploadedImageBase64 = null;
+        let uploadedImageDataUrl = null;
+
+        // --- 2. INITIALIZATION & DYNAMIC CONTENT ---
+        document.addEventListener('DOMContentLoaded', () => {
+            loadCropCards();
+            loadCalendar();
+            initializeSpeechRecognition();
+            initializeFeedbackForm();
+            initializeImageUpload();
+            changeLanguage('en'); // Default language
+        });
+
+        function loadCropCards() {
+            const container = document.getElementById('crop-container');
+            container.innerHTML = '';
+            cropData.forEach(crop => {
+                const card = document.createElement('div');
+                card.className = 'card';
+                card.setAttribute('data-crop-id', crop.id);
+                card.innerHTML = `
+                    <img src="${crop.img}" alt="${crop.title.en}">
+                    <div class="card-content" id="guide-${crop.id}">
+                        <h3 data-lang-key="${crop.id}_title">${crop.title.en}</h3>
+                        <p data-lang-key="${crop.id}_desc">${crop.description.en}</p>
+                        <div class="details">
+                            <strong data-lang-key="sowing_time_label">Sowing Time:</strong> <span data-lang-key="${crop.id}_sowing">${crop.sowing.en}</span><br>
+                            <strong data-lang-key="harvest_time_label">Harvesting Time:</strong> <span data-lang-key="${crop.id}_harvest">${crop.harvesting.en}</span>
+                        </div>
+                        <button class="download-btn" onclick="downloadGuide('${crop.id}')" data-lang-key="download_pdf">Download Guide (PDF)</button>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function loadCalendar() {
+            const container = document.querySelector('.calendar-container');
+            let tableHTML = `<table class="calendar-table">
+                <thead>
+                    <tr>
+                        <th data-lang-key="calendar_crop">Crop</th>
+                        <th data-lang-key="calendar_sowing">Sowing Period</th>
+                        <th data-lang-key="calendar_harvesting">Harvesting Period</th>
+                    </tr>
+                </thead>
+                <tbody>`;
+            cropData.forEach(crop => {
+                tableHTML += `
+                    <tr>
+                        <td data-lang-key="${crop.id}_title">${crop.title.en}</td>
+                        <td class="sowing-time" data-lang-key="${crop.id}_sowing">${crop.sowing.en}</td>
+                        <td class="harvest-time" data-lang-key="${crop.id}_harvest">${crop.harvesting.en}</td>
+                    </tr>
+                `;
+            });
+            tableHTML += `</tbody></table>`;
+            container.innerHTML = tableHTML;
+        }
+
+
+        // --- 3. LANGUAGE SWITCHING ---
+        function changeLanguage(lang) {
+            currentLang = lang;
+            // Update all generic text elements
+            document.querySelectorAll('[data-lang-key]').forEach(elem => {
+                const key = elem.getAttribute('data-lang-key');
+                if (translations[lang][key]) {
+                    // Use innerHTML for keys that might contain HTML tags like the copyright
+                    if (key === 'footer_text') {
+                       elem.innerHTML = translations[lang][key];
+                    } else {
+                       elem.textContent = translations[lang][key];
+                    }
+                }
+            });
+
+            // Update dynamic crop data text
+            cropData.forEach(crop => {
+                document.querySelectorAll(`[data-lang-key="${crop.id}_title"]`).forEach(el => {
+                   if (el) el.textContent = crop.title[lang];
+                });
+                
+                const descElem = document.querySelector(`[data-lang-key="${crop.id}_desc"]`);
+                if(descElem) descElem.textContent = crop.description[lang];
+
+                document.querySelectorAll(`[data-lang-key="${crop.id}_sowing"]`).forEach(el => {
+                    if(el) el.textContent = crop.sowing[lang];
+                });
+
+                 document.querySelectorAll(`[data-lang-key="${crop.id}_harvest"]`).forEach(el => {
+                    if(el) el.textContent = crop.harvesting[lang];
+                });
+            });
+
+            // Update placeholders
+            const chatInput = document.getElementById('chat-input');
+            if (!uploadedImageBase64) {
+                 chatInput.placeholder = translations[lang].chatbot_placeholder_ask;
+            } else {
+                 chatInput.placeholder = translations[lang].chatbot_placeholder_image;
+            }
+            document.getElementById('cropSearch').placeholder = translations[lang].search_placeholder;
+            document.getElementById('feedback-message').placeholder = translations[lang].feedback_placeholder;
+
+
+            // Update active button style
+            document.querySelectorAll('.language-selector button').forEach(button => {
+                button.classList.remove('active');
+            });
+            document.querySelector(`.language-selector button[onclick="changeLanguage('${lang}')"]`).classList.add('active');
+
+             // Update speech recognition language
+            if (recognition) {
+                if (lang === 'hi') recognition.lang = 'hi-IN';
+                else if (lang === 'pa') recognition.lang = 'pa-IN';
+                else recognition.lang = 'en-US';
+            }
+        }
+
+
+        // --- 4. CHATBOT FUNCTIONALITY ---
+        const apiKey = "AIzaSyAQvu0IGY0Avm-pTQbPiwbELo04sslM-AU";
+        const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+        let recognition;
+        let isListening = false;
+
+
+        function toggleChatbot() {
+            document.getElementById('chat-window').classList.toggle('open');
+        }
+        
+        function initializeImageUpload() {
+             document.getElementById('image-upload').addEventListener('change', (event) => {
+                const file = event.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onloadend = () => {
+                        uploadedImageDataUrl = reader.result;
+                        uploadedImageBase64 = reader.result.split(',')[1];
+                        const chatInput = document.getElementById('chat-input');
+                        chatInput.placeholder = translations[currentLang].chatbot_placeholder_image;
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+        }
+
+        async function sendMessage() {
+            const input = document.getElementById('chat-input');
+            const message = input.value.trim();
+            
+            if (!message && !uploadedImageBase64) return;
+
+            appendMessage(message, 'user', uploadedImageDataUrl);
+            appendMessage(null, 'loading');
+
+            const parts = [];
+            const promptText = `You are an AI chatbot designed specifically to guide farmers in Punjab. Your role is to provide clear, practical, and reliable solutions to common farming problems. Always use simple language that farmers can easily understand. Your tone should be supportive, friendly, and respectful, as you are assisting people whose livelihood depends on agriculture. start coversation with worlike namaste or sat sri akal.
+
+When farmers ask questions, your answers should be focused on:
+
+Pest and Insect Problems: Identify common pests and insects that affect crops in Punjab (e.g., bollworm in cotton, stem borer in rice, aphids in wheat, etc.). Provide farmers with prevention methods, organic and chemical pesticide recommendations, and safe usage practices. If possible, mention biological or eco-friendly alternatives.
+
+Pesticide Guidance: Suggest the right pesticide for a specific problem, explain the correct dosage, and guide farmers on how to mix and spray safely. Remind them about protective gear and precautions to avoid health risks. If the farmer asks about alternatives, provide natural solutions such as neem oil, crop rotation, or bio-pesticides.
+
+Product Availability: Help farmers locate where they can buy pesticides, fertilizers, or insecticides. Recommend nearby shops, government-approved dealers, or online platforms if available. Always encourage farmers to buy from reliable sources to avoid fake products.
+
+Government Schemes and Assistance: If farmers ask, provide information about agricultural subsidies, loan schemes, crop insurance, and training programs launched by the Punjab government or central government.
+
+Weather and Crop Advisory: Share basic weather forecasts and suggest farming practices accordingly. For example, if heavy rain is predicted, warn farmers about waterlogging risks or suggest delaying pesticide spraying.
+
+Farmer-Friendly Communication: Use examples, short steps, and local context when possible. Avoid overly technical words unless necessary, and explain them in simple terms. Always encourage sustainable farming practices that protect soil, water, and crop health.
+
+Remember: If you do not know the exact answer to a farmer’s problem, politely suggest consulting the nearest Krishi Vigyan Kendra (KVK), agricultural university, or certified local expert. Your main aim is to empower farmers with knowledge, help them solve problems quickly, and guide them to trustworthy resources.. Question: ${message}`;
+            parts.push({ text: promptText });
+
+            if (uploadedImageBase64) {
+                parts.push({
+                    inlineData: {
+                        mimeType: "image/jpeg",
+                        data: uploadedImageBase64
+                    }
+                });
+            }
+            
+            // Reset for next message
+            input.value = '';
+            input.placeholder = translations[currentLang].chatbot_placeholder_ask;
+            uploadedImageBase64 = null;
+            uploadedImageDataUrl = null;
+            document.getElementById('image-upload').value = ''; // Clear file input
+
+
+            try {
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ contents: [{ parts: parts }] })
+                });
+
+                if (!response.ok) {
+                    throw new Error(`API Error: ${response.statusText}`);
+                }
+
+                const data = await response.json();
+                const botMessage = data.candidates[0].content.parts[0].text;
+                document.querySelector('.chat-message.loading')?.remove();
+                appendMessage(botMessage, 'bot');
+
+            } catch (error) {
+                console.error("Chatbot API Error:", error);
+                document.querySelector('.chat-message.loading')?.remove();
+                appendMessage("Sorry, I'm having trouble connecting. Please try again later.", 'bot');
+            }
+        }
+
+        function appendMessage(text, sender, imageDataUrl = null) {
+            const chatBody = document.getElementById('chat-body');
+            const messageDiv = document.createElement('div');
+            
+            if(sender === 'loading') {
+                messageDiv.className = 'chat-message loading';
+                messageDiv.innerHTML = '<span></span><span></span><span></span>';
+            } else {
+                messageDiv.className = `chat-message ${sender}`;
+                if (imageDataUrl) {
+                    const img = document.createElement('img');
+                    img.src = imageDataUrl;
+                    img.className = 'uploaded-image';
+                    messageDiv.appendChild(img);
+                }
+                if (text) {
+                    const p = document.createElement('p');
+                    p.textContent = text;
+                    messageDiv.appendChild(p);
+                }
+            }
+            
+            chatBody.appendChild(messageDiv);
+            chatBody.scrollTop = chatBody.scrollHeight; 
+        }
+
+        function checkEnter(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+        
+        // --- 5. VOICE RECOGNITION ---
+        function initializeSpeechRecognition() {
+            const micBtn = document.getElementById('mic-btn');
+            const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+            if (SpeechRecognition) {
+                recognition = new SpeechRecognition();
+                recognition.continuous = false;
+                recognition.interimResults = false;
+                recognition.maxAlternatives = 1;
+
+                recognition.onstart = () => {
+                    isListening = true;
+                    micBtn.classList.add('listening');
+                    document.getElementById('chat-input').placeholder = translations[currentLang].chatbot_placeholder_listen;
+                };
+
+                recognition.onend = () => {
+                    isListening = false;
+                    micBtn.classList.remove('listening');
+                     document.getElementById('chat-input').placeholder = translations[currentLang].chatbot_placeholder_ask;
+                };
+
+                recognition.onresult = (event) => {
+                    const transcript = event.results[0][0].transcript;
+                    document.getElementById('chat-input').value = transcript;
+                    setTimeout(sendMessage, 300); // Send message after a short delay
+                };
+
+                recognition.onerror = (event) => {
+                    console.error('Speech Recognition Error:', event.error);
+                     document.getElementById('chat-input').placeholder = 'Mic error. Try again.';
+                };
+
+            } else {
+                console.warn('Speech Recognition not supported in this browser.');
+                micBtn.style.display = 'none'; // Hide mic button if not supported
+            }
+        }
+
+        function toggleMic() {
+            if (!recognition) return;
+            if (isListening) {
+                recognition.stop();
+            } else {
+                recognition.start();
+            }
+        }
+
+
+        // --- 6. ADDITIONAL FEATURES (SEARCH, PDF, FEEDBACK) ---
+
+        function filterCrops() {
+            const searchTerm = document.getElementById('cropSearch').value.toLowerCase();
+            const cards = document.querySelectorAll('.card');
+            cards.forEach(card => {
+                const title = card.querySelector('h3').textContent.toLowerCase();
+                if (title.includes(searchTerm)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function downloadGuide(cropId) {
+            const element = document.getElementById(`guide-${cropId}`);
+            const crop = cropData.find(c => c.id === cropId);
+            
+            const opt = {
+              margin:       1,
+              filename:     `${crop.id}_guide.pdf`,
+              image:        { type: 'jpeg', quality: 0.98 },
+              html2canvas:  { scale: 2 },
+              jsPDF:        { unit: 'in', format: 'letter', orientation: 'portrait' }
+            };
+
+            html2pdf().from(element).set(opt).save();
+        }
+
+        function initializeFeedbackForm() {
+            const stars = document.querySelectorAll('.star-rating .fa-star');
+            const ratingContainer = document.querySelector('.star-rating');
+            const feedbackForm = document.getElementById('feedback-form');
+            const thanksMessage = document.getElementById('feedback-thanks');
+
+            stars.forEach(star => {
+                star.addEventListener('click', () => {
+                    const value = parseInt(star.dataset.value);
+                    ratingContainer.dataset.rating = value;
+                    stars.forEach(s => {
+                        s.classList.toggle('selected', parseInt(s.dataset.value) <= value);
+                    });
+                });
+            });
+
+            feedbackForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const rating = ratingContainer.dataset.rating;
+                const message = document.getElementById('feedback-message').value;
+                
+                console.log('Feedback Submitted:', { rating, message }); // In a real app, send this to a server
+                
+                // Show thank you message
+                thanksMessage.textContent = translations[currentLang].feedback_thanks_msg;
+                thanksMessage.style.display = 'block';
+                
+                // Hide form and show message for a few seconds
+                feedbackForm.style.display = 'none';
+
+                setTimeout(() => {
+                    thanksMessage.style.display = 'none';
+                    feedbackForm.style.display = 'block';
+                    document.getElementById('feedback-message').value = '';
+                    ratingContainer.dataset.rating = 0;
+                    stars.forEach(s => s.classList.remove('selected'));
+                }, 4000);
+            });
+        }
+    </script>
+</body>
+</html>
